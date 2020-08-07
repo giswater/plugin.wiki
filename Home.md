@@ -3,7 +3,7 @@ Welcome to the giswater_qgis_plugin wiki!
 
 On this repository we work all related to the buttons of Giswater project. 
 
-All work is released under GNU-GPL V3. We wish you like.
+All work is released under GNU-GPL V3. We hope you like it.
 Enjoy it!
 
 | [About us](https://github.com/Giswater/giswater_qgis_pluguin/wiki/About_us) | [Setup guide](https://github.com/Giswater/giswater_qgis_pluguin/wiki/setup_guide)| [Usefull methods](https://github.com/Giswater/giswater_qgis_pluguin/wiki/useful-methods) |
