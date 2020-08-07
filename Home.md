@@ -6,7 +6,7 @@ On this repository we work all related to the buttons of Giswater project.
 All work is released under GNU-GPL V3. We hope you like it.
 Enjoy it!
 
-| [About us](https://github.com/Giswater/giswater_qgis_pluguin/wiki/About_us) | [Setup guide](https://github.com/Giswater/giswater_qgis_pluguin/wiki/setup_guide)| [Usefull methods](https://github.com/Giswater/giswater_qgis_pluguin/wiki/useful-methods) |
+| [About us](https://github.com/Giswater/giswater_qgis_pluguin/wiki/About_us) | [Setup guide](https://github.com/Giswater/giswater_qgis_pluguin/wiki/setup_guide)| [Useful methods](https://github.com/Giswater/giswater_qgis_pluguin/wiki/useful-methods) |
 | ------------- | ------------- | ------------- |
 | <p align="center"> <img src="https://github.com/Giswater/docs/blob/dev/github/img/About_us.png" width="75px" align="center" /> </p> | <p align="center"> <img src="https://github.com/Giswater/docs/blob/dev/github/img/Setup_guide.png" width="75px" align="center" /> </p> | <p align="center"> <img src="https://github.com/Giswater/docs/blob/dev/github/img/Documents.png" width="75px" align="center" /> </p> |
 | <p align="center"> In this section you will learn about Giswater </p> | <p align="center"> Here you will learn the basic concepts of the giswater's python program and after it, you will be able to use it </p> | <p align="center"> In this section we show you all the functions we have used </p> |
