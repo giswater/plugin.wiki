@@ -15,4 +15,4 @@ Enjoy it!
 ### Some questions or need for help?
 
 Here you have a [link](https://github.com/Giswater/giswater_dbmodel/wiki/Faqs) with the answer of the most common questions. Also you can visit our [forum](https://www.giswater.org/foro/) at giswater.org. 
-If it doesn't help you, you can contact us through the email info@bgeo.es.
+If it doesn't help you, you can contact us through the email info@giswater.org
