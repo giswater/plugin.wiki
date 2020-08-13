@@ -1,7 +1,7 @@
 ***
-## Welcome to the giswater_dbmodel wiki!
+## Welcome to the giswater_qgis_plugin wiki!
 
-On this repository we work all related database model of Giswater project. 
+On this repository we work all related to the QGIS plugin of the Giswater project. 
 
 All work is released under GNU-GPL V3. We hope you like it.
 Enjoy it!
