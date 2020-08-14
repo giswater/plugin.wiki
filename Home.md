@@ -9,7 +9,7 @@ Enjoy it!
 | [About us](https://github.com/Giswater/giswater_qgis_plugin/wiki/About-us) | [Setup guide](https://github.com/Giswater/giswater_qgis_plugin/wiki/Setup-guide)|  [Documentation](https://github.com/Giswater/giswater_qgis_plugin/wiki/Documentation) | [Contributions](https://github.com/Giswater/giswater_qgis_plugin/wiki/Contributions) |
 | :-------------: | :-------------: |:-------------: | :-------------: |
 | <img src="https://github.com/Giswater/docs/blob/dev/github/img/About_us.png" width="75px"/>  | <img src="https://github.com/Giswater/docs/blob/dev/github/img/Setup_guide.png" width="75px"/> | <img src="https://github.com/Giswater/docs/blob/dev/github/img/Documents.png" width="75px"/> |<img src="https://github.com/Giswater/docs/blob/dev/github/img/contributions.png" width="75px"/> |
-| In this section you will learn all about who we are and what we do | Here you can find basic concepts of QGIS plugin of the Giswater project | In this section we show you all the things relationed with functions |  In this section you will learn how to contribute with our code |
+| In this section you will learn all about who we are and what we do | Here you can find basic concepts of QGIS plugin of the Giswater project | In this section we show you all the things related with functions |  In this section you will learn how to contribute with our code |
 
 ---
 ### Some questions or need for help?
