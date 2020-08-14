@@ -1,5 +1,5 @@
 ***
-## Welcome to the giswater_qgis_plugin wiki!!
+## Welcome to the giswater_qgis_plugin wiki!
 
 On this repository we work all related to the QGIS plugin of the Giswater project.  
 
