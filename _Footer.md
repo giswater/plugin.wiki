@@ -1,4 +1,4 @@
-[<img src="https://github.com/Giswater/docs/blob/master/github/img/0001.png" width="175px" align="left"/>](https://www.giswater.org)
+[<img src="https://github.com/Giswater/docs/blob/master/github/img/giswater_logo.png" width="175px" align="left"/>](https://www.giswater.org)
 [<img src="https://github.com/Giswater/docs/blob/master/github/img/twiter_logo.png" width="30px" align="right"/> ](https://twitter.com/Giswater)
 [<img src="https://github.com/Giswater/docs/blob/master/github/img/facebook_logo.png" width="30px" align="right"/>](https://www.facebook.com/Giswater-1407937692791145/)
 [<img src="https://github.com/Giswater/docs/blob/master/github/img/linkedin_logo.png" width="30px" align="right" /> ](https://es.linkedin.com/company/giswater)
