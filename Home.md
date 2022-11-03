@@ -16,3 +16,5 @@ Enjoy it!
 
 Here you have a [link](https://github.com/Giswater/giswater_qgis_plugin/wiki/FAQs) with the answer of the most common questions. Also, you can visit our [forum](https://www.giswater.org/foro/) in giswater.org. 
 If it doesn't help you, you can contact us through the email info@giswater.org. 
+
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
