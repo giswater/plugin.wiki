@@ -4,5 +4,5 @@ Specifies the shapes of the triangular unit hydrographs that determine the amoun
 
 | Column name | Data type | Description |
 |:---:|:---:|:---:|
-|id | integer | Id of hydrograph, defined on [inp_hydrograph_id](https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_inp_hydrograph_id)| | |     
+|id | integer | Id of hydrograph, defined on [inp_hydrograph_id](https://github.com/giswater/plugin/wiki/ud_inp_hydrograph_id)| | |     
 |text | character varying(254) | Shape definition| | |   

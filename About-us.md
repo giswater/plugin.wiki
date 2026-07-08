@@ -5,8 +5,8 @@ Water management has always been complex and expensive. It has always been diffi
 
 Since 2014 when GISWATER was born, it have been the first open source software specifically designed for water supply and water management. This software connects different IT solutions and pre-existent databases allowing you to setup a high performance management system in combination with hydraulic software as well EPANET or SWMM.
 
-## [What makes Giswater powerful managing EPANET & SWMM?](https://github.com/Giswater/giswater_qgis_plugin/wiki/hydraulic-capabilities)
+## [What makes Giswater powerful managing EPANET & SWMM?](https://github.com/giswater/plugin/wiki/hydraulic-capabilities)
 
-[Project & Community](https://github.com/Giswater/giswater_qgis_plugin/wiki/Project-&-Community)
+[Project & Community](https://github.com/giswater/plugin/wiki/Project-&-Community)
 
-[Functionalities: Why use GISWATER?](https://github.com/Giswater/giswater_qgis_plugin/wiki/Funcionalities)
+[Functionalities: Why use GISWATER?](https://github.com/giswater/plugin/wiki/Funcionalities)

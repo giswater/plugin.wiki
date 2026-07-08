@@ -7,5 +7,5 @@
 |:---:|:---:|:---:|:---:|
   id |integer |Id||
   compost_id | character varying(16)  |Id of composition price|`P_CONCRETE-20`|
-  simple_id | character varying(16)  |Id of simple price, defined on [plan_price](https://github.com/Giswater/giswater_qgis_plugin/wiki/plan_price)|`F931201F`|
+  simple_id | character varying(16)  |Id of simple price, defined on [plan_price](https://github.com/giswater/plugin/wiki/plan_price)|`F931201F`|
   value |numeric(16,4)|Numeric value of a percent that simple price has in a compost value |`0.2`|

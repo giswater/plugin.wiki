@@ -5,14 +5,14 @@ Identifies each subcatchment within the study area. Subcatchments are land area 
 | Column name | Data type | Description | Domain values |
 |:---:|:---:|:---:|:---:|
 |subc_id | character varying(16) |Id of subcatchment | | |
-|outlet_id | character varying(100) |Id of outlet, defined on [inp_outlet](https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_inp_outlet) | | |
-|rg_id | character varying(16) | Id of raingage, defined on [raingage](https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_raingage)| | |
+|outlet_id | character varying(100) |Id of outlet, defined on [inp_outlet](https://github.com/giswater/plugin/wiki/ud_inp_outlet) | | |
+|rg_id | character varying(16) | Id of raingage, defined on [raingage](https://github.com/giswater/plugin/wiki/ud_raingage)| | |
 |area | numeric(16,6) |Area of the subcatchment | | |
 |imperv | numeric(12,4) |Percent imperviousness of subcatchment. | | | 
 |width | numeric(12,4) |Characteristic width of subcatchment | | | 
 |slope | numeric(12,4) | Subcatchment slope| | | 
 |clength | numeric(12,4) |Total curb length | | | 
-|snow_id | character varying(16) | Id of snowpack, defined on [inp_snowpack_id](https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_inp_snowpack_id) | | |
+|snow_id | character varying(16) | Id of snowpack, defined on [inp_snowpack_id](https://github.com/giswater/plugin/wiki/ud_inp_snowpack_id) | | |
 |nimp | numeric(12,4) |Manning's n for overland flow over the impervious sub-area | | | 
 |nperv | numeric(12,4) | Manning's n for overland flow over the pervious sub-area| | | 
 |simp | numeric(12,4) |Depression storage for impervious sub-area| | | 
@@ -31,8 +31,8 @@ Identifies each subcatchment within the study area. Subcatchments are land area 
 |curveno | numeric(12,4) | SCS Curve Number| | | 
 |conduct_2 | numeric(12,4) |Soil saturated hydraulic conductivity | | | 
 |drytime_2 | numeric(12,4) | Time it takes for fully saturated soil to dry | | | 
-|sector_id | integer|Id of the hydrological sector, defined on [sector](https://github.com/Giswater/giswater_qgis_plugin/wiki/sector) | | |
-|hydrology_id | integer| Id of hydrology, defined on [cat_hydrology](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_hydrology) | | |
+|sector_id | integer|Id of the hydrological sector, defined on [sector](https://github.com/giswater/plugin/wiki/sector) | | |
+|hydrology_id | integer| Id of hydrology, defined on [cat_hydrology](https://github.com/giswater/plugin/wiki/cat_hydrology) | | |
 |the_geom | geometry(MultiPolygon,SRID) | Multi polygon geometry of subcatchment| | |
 |descript | text| Description| | |  
 |nperv_pattern_id|varchar(16)|Pattern for different subcatchment areas||

@@ -4,9 +4,9 @@ Catalog of materials. Here is the list of all materials used in the Giswater pro
 
 Although it is not strictly mandatory to fill out this catalog, having information about the materials in our network is crucial, so it is hardly recommended to set the materials on this table.
 
-It its related to `matcat_id` columns on WS tables [cat_arc](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_arc), [cat_node](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_node), [cat_connec](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_connec), [cat_element](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_element) and cat_link.
+It its related to `matcat_id` columns on WS tables [cat_arc](https://github.com/giswater/plugin/wiki/cat_arc), [cat_node](https://github.com/giswater/plugin/wiki/cat_node), [cat_connec](https://github.com/giswater/plugin/wiki/cat_connec), [cat_element](https://github.com/giswater/plugin/wiki/cat_element) and cat_link.
 
-It its related to `matcat_id` columns on UD tables [cat_arc](https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_cat_arc), [cat_node](https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_cat_node), [cat_connec](https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_cat_connec), [cat_element](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_element), [cat_gully](https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_cat_gully) and cat_link.
+It its related to `matcat_id` columns on UD tables [cat_arc](https://github.com/giswater/plugin/wiki/ud_cat_arc), [cat_node](https://github.com/giswater/plugin/wiki/ud_cat_node), [cat_connec](https://github.com/giswater/plugin/wiki/ud_cat_connec), [cat_element](https://github.com/giswater/plugin/wiki/cat_element), [cat_gully](https://github.com/giswater/plugin/wiki/ud_cat_gully) and cat_link.
 
 ## Fields:
 

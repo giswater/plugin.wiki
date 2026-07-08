@@ -4,14 +4,14 @@ Config_param_system table has all variables to define behaviour of the system. S
 
 ## Variables classified in function of role:
 
-* [Admin](https://github.com/Giswater/giswater_qgis_plugin/wiki/Admin-parameters)
-* [Basic](https://github.com/Giswater/giswater_qgis_plugin/wiki/Basic-parameters)
-* [Edit](https://github.com/Giswater/giswater_qgis_plugin/wiki/Edit-parameters)
-* [O&M](https://github.com/Giswater/giswater_qgis_plugin/wiki/OM-parameters)
-* [Plan](https://github.com/Giswater/giswater_qgis_plugin/wiki/Plan-parameters)
-* [Utils](https://github.com/Giswater/giswater_qgis_plugin/wiki/Utils-parameters)
+* [Admin](https://github.com/giswater/plugin/wiki/Admin-parameters)
+* [Basic](https://github.com/giswater/plugin/wiki/Basic-parameters)
+* [Edit](https://github.com/giswater/plugin/wiki/Edit-parameters)
+* [O&M](https://github.com/giswater/plugin/wiki/OM-parameters)
+* [Plan](https://github.com/giswater/plugin/wiki/Plan-parameters)
+* [Utils](https://github.com/giswater/plugin/wiki/Utils-parameters)
 
-In addition there are some usefull variables [(dual variables)](https://github.com/Giswater/giswater_qgis_plugin/wiki/config-dual-variables) which may have dual value in function of the state-of-the-art of the project, in order to make easy the initial migration and after to make stable the production enviroment.
+In addition there are some usefull variables [(dual variables)](https://github.com/giswater/plugin/wiki/config-dual-variables) which may have dual value in function of the state-of-the-art of the project, in order to make easy the initial migration and after to make stable the production enviroment.
 
 ## Fields:
 | Column name | Data type | Description | Example | Domain values |

@@ -5,10 +5,10 @@ Defines conduit arc properties in the selected alternative.
 
 | Column name | Data type | Description | Domain values|
 |:---:|:---:|:---:|:---:|
-|dscenario_id| integer |Id of demand scenario, defined on [cat_dscenario](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_dscenario)| |     
+|dscenario_id| integer |Id of demand scenario, defined on [cat_dscenario](https://github.com/giswater/plugin/wiki/cat_dscenario)| |     
 |arc_id | character varying(50)|Id of arc | | |  
-|  arccat_id | character varying(30) | Id of arccatalog, defined on [cat_arc](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_arc)| |,
-|  matcat_id | character varying(30) |Id of material, used in case when material is not specified on arc catalog, defined on [cat_mat_node](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_mat_node)| |
+|  arccat_id | character varying(30) | Id of arccatalog, defined on [cat_arc](https://github.com/giswater/plugin/wiki/cat_arc)| |,
+|  matcat_id | character varying(30) |Id of material, used in case when material is not specified on arc catalog, defined on [cat_mat_node](https://github.com/giswater/plugin/wiki/cat_mat_node)| |
 |custom_n | numeric(12,4)| Customized manning coefficient (this value overwrites manning’s value defined for material)| | |  
 |barrels | smallint| Number of barrels associated with a conduit | |  
 |culvert | character varying(10)| Code number for the conduit’s inlet geometry if it is a culvert subject to possible inlet flow control| | |  

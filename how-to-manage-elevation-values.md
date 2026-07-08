@@ -27,5 +27,5 @@ This columns are whole calculated by system and their values means:<br>
 
 **Details:**
 <p align="left">
-<img width="3500" src="https://github.com/Giswater/docs/blob/master/github/img/ud_arc_en_US.png">
+<img width="3500" src="https://github.com/giswater/docs/blob/master/github/img/ud_arc_en_US.png">
 </p>

@@ -5,7 +5,7 @@ Defines data curves.
 | Column name | Data type | Description | Domain values|
 |:---:|:---:|:---:|:---:|
 |id | character varying(16) | Id of curve| | |  
-|curve_type | character varying(20) | Curve type, defined on [inp_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/inp_typevalue) as _inp_value_curve_|`EFFICIENCY, HEADLOSS, PUMP, VOLUME` | |  
+|curve_type | character varying(20) | Curve type, defined on [inp_typevalue](https://github.com/giswater/plugin/wiki/inp_typevalue) as _inp_value_curve_|`EFFICIENCY, HEADLOSS, PUMP, VOLUME` | |  
 |descript | text | Description| | |   
 |expl_id|integer|Indicates which exploitation it is assigned to||
 |log|text|||

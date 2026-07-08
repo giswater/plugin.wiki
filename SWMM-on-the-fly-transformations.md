@@ -2,10 +2,10 @@ In order to fit the hydraulic capabilities of inventory elements with SWMM, Gisw
 
 ## **CHAMBER & VARCS -> JUNCTION WITH FLOW-REGULATOR**
 <p align="center">
-  <img width="500" src="https://github.com/Giswater/docs/blob/master/github/img/otf-ud-junction-flowreg.png">
+  <img width="500" src="https://github.com/giswater/docs/blob/master/github/img/otf-ud-junction-flowreg.png">
 </p>
 
 ## **CHAMBER & VARCS -> STORAGE WITH PUMP-STATION AND FLOW-REGULATOR**
 <p align="center">
-  <img width="500" src="https://github.com/Giswater/docs/blob/master/github/img/otf-ud-storage-flowreg-pumpstation.png">
+  <img width="500" src="https://github.com/giswater/docs/blob/master/github/img/otf-ud-storage-flowreg-pumpstation.png">
 </p>

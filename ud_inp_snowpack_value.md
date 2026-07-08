@@ -5,8 +5,8 @@ Specifies parameters values that govern how snowfall accumulates and melts on th
 | Column name | Data type | Description | Domain values |
 |:---:|:---:|:---:|:---:|
 |id | serial| Id  | | |  
-|snow_id | character varying(16)|Id of snowpack, defined on [inp_snowpack_id](https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_inp_snowpack_id) | | |  
-|snow_type | character varying(16)|Type of snow, defined on [inp_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/inp_typevalue) as _inp_typevalue_snow_| `IMPERVIOUS, PERVIOUS, PLOWABLE, REMOVAL`| |  
+|snow_id | character varying(16)|Id of snowpack, defined on [inp_snowpack_id](https://github.com/giswater/plugin/wiki/ud_inp_snowpack_id) | | |  
+|snow_type | character varying(16)|Type of snow, defined on [inp_typevalue](https://github.com/giswater/plugin/wiki/inp_typevalue) as _inp_typevalue_snow_| `IMPERVIOUS, PERVIOUS, PLOWABLE, REMOVAL`| |  
 |value_1 | numeric(12,3)|Parameter value | | |  
 |value_2 | numeric(12,3)|Parameter value | | |  
 |value_3 | numeric(12,3)|Parameter value | | |   

@@ -8,7 +8,7 @@ Identifies each subcatchment within the study area. Subcatchments are land area 
 |node_id| varchar(50) |Id of node| | |
 |elev| numeric(12, 3)|Elevation at which the element is located|| 
 |ymax| numeric(12, 3)|Depth of the element||
-|storage_type| varchar(18)|Type of storage, defined on [inp_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/inp_typevalue) as inp_typevalue_storage|`FUNCTIONAL, TABULAR` |
+|storage_type| varchar(18)|Type of storage, defined on [inp_typevalue](https://github.com/giswater/plugin/wiki/inp_typevalue) as inp_typevalue_storage|`FUNCTIONAL, TABULAR` |
 |curve_id| varchar(16)|Id of the curve|| 
 |a1| numeric(12, 4)|Coefficient of FUNCTIONAL relation between surface area and depth|| 
 |a2| numeric(12, 4)|Exponent of FUNCTIONAL relation between surface area and depth||

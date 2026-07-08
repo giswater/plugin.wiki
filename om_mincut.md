@@ -10,13 +10,13 @@ id | integer | Id | | |
 work_order | character varying(50) | Work order related to the breakdown |`E938/01/2020` |
 mincut_state | smallint | State of the process, defined on om_typevalue as _mincut_state_|`2`| | |
 mincut_class | smallint |Class of the implemented process, defined on om_typevalue as _mincut_class_ | `1`| | |
-mincut_type | character varying(30) | Type of the implemented process, defined on [om_mincut_cat_type](https://github.com/Giswater/giswater_qgis_plugin/wiki/om_mincut_cat_type)|`Real` | |
+mincut_type | character varying(30) | Type of the implemented process, defined on [om_mincut_cat_type](https://github.com/giswater/plugin/wiki/om_mincut_cat_type)|`Real` | |
 received_date | date | Date and time of receiving the information| `2020-02-08`| |
-expl_id | integer | Exploitation in which mincut is located, defined on [exploitation ](https://github.com/Giswater/giswater_qgis_plugin/wiki/exploitation )  | `1`| |
-macroexpl_id | integer |Macroexploitation in which mincut is located, defined on [macroexploitation ](https://github.com/Giswater/giswater_qgis_plugin/wiki/macroexploitation) and related to expl_id value  | `1` | |
-muni_id | integer | Municipality in which mincut is located, defined on [ext_municipality](https://github.com/Giswater/giswater_qgis_plugin/wiki/ext_municipality)  |  `1`| |
+expl_id | integer | Exploitation in which mincut is located, defined on [exploitation ](https://github.com/giswater/plugin/wiki/exploitation )  | `1`| |
+macroexpl_id | integer |Macroexploitation in which mincut is located, defined on [macroexploitation ](https://github.com/giswater/plugin/wiki/macroexploitation) and related to expl_id value  | `1` | |
+muni_id | integer | Municipality in which mincut is located, defined on [ext_municipality](https://github.com/giswater/plugin/wiki/ext_municipality)  |  `1`| |
 postcode | character varying(16) |  Postcode of mincut's location | | |
-streetaxis_id | character varying(250) | Street in which mincut is located, defined on [ext_streetaxis](https://github.com/Giswater/giswater_qgis_plugin/wiki/ext_streetaxis)|`1-10110C` | |
+streetaxis_id | character varying(250) | Street in which mincut is located, defined on [ext_streetaxis](https://github.com/giswater/plugin/wiki/ext_streetaxis)|`1-10110C` | |
 postnumber | character varying(16) | Post number of the mincut's location|`21` | |
 anl_cause | character varying(30) | Initial cause, defined on om_typevalue as _mincut_cause_| `1`| |
 anl_tstamp | timestamp without time zone  | Date and time of analysis| | |

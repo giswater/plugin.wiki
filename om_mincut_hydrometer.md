@@ -6,5 +6,5 @@ Table that stores information of mincut results related to hydrometers.
 | Column name | Data type | Description | Example |
 |:---:|:---:|:---:|:---:|
 id | serial | Id | | | 
-result_id | integer |Id of related mincut, defined on [om_mincut](https://github.com/Giswater/giswater_qgis_plugin/wiki/om_mincut) | | | 
+result_id | integer |Id of related mincut, defined on [om_mincut](https://github.com/giswater/plugin/wiki/om_mincut) | | | 
 hydrometer_id | character varying(16) | Id of hydrometers involved in the process  | | | 

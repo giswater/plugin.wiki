@@ -4,12 +4,12 @@ Catalog of system parameters, which may be set by user.
 
 
 ## Classification of variables:
-* [Edit](https://github.com/Giswater/giswater_qgis_plugin/wiki/Edit_user_parameters)
-* [EPA](https://github.com/Giswater/giswater_qgis_plugin/wiki/Epa_user_parameters)
-* [O&M](https://github.com/Giswater/giswater_qgis_plugin/wiki/OM_user_parameters)
-* [Plan](https://github.com/Giswater/giswater_qgis_plugin/wiki/Plan_user_parameters)
-* [Utils](https://github.com/Giswater/giswater_qgis_plugin/wiki/Utils_user_parameters)
-* [QGIS](https://github.com/Giswater/giswater_qgis_plugin/wiki/QGIS_user_parameters)
+* [Edit](https://github.com/giswater/plugin/wiki/Edit_user_parameters)
+* [EPA](https://github.com/giswater/plugin/wiki/Epa_user_parameters)
+* [O&M](https://github.com/giswater/plugin/wiki/OM_user_parameters)
+* [Plan](https://github.com/giswater/plugin/wiki/Plan_user_parameters)
+* [Utils](https://github.com/giswater/plugin/wiki/Utils_user_parameters)
+* [QGIS](https://github.com/giswater/plugin/wiki/QGIS_user_parameters)
 
 
 ## Fields:
@@ -19,7 +19,7 @@ Catalog of system parameters, which may be set by user.
 | id| text|Name of the parameter| `basic_search_exploitation_vdefaut`||
 | formname| text| Name of form on which parameter appears |`config`|`[config, dynamic, epaoptions, hidden]`|
 | descript | text | Description  |`Selected exploitation will be the one in which the features will be searched` ||
-| sys_role | character varying(30) | Role for which parameter is available, defined on [sys_role](https://github.com/Giswater/giswater_qgis_plugin/wiki/sys_role)| `role_basic`||
+| sys_role | character varying(30) | Role for which parameter is available, defined on [sys_role](https://github.com/giswater/plugin/wiki/sys_role)| `role_basic`||
 | idval |text | Parameter tag, related to formname epaoptions  |`ACCURACY` ||
 | label | text | Parameter name showed to user on configuration form | `Search exploitation:`||
 | dv_querytext | text | Query that fills in combobox and typeahead widgets in the form |`SELECT expl_id AS id , name as idval FROM exploitation WHERE expl_id IS NOT NULL` ||

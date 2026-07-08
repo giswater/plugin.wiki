@@ -1,7 +1,7 @@
 ---
 ## Description:
 Configuration of user's parameters. Set individually for each user using config button of Giswater plugin.<br>
-List of all parameters is available on table [sys_param_user](https://github.com/Giswater/giswater_qgis_plugin/wiki/sys_param_user).
+List of all parameters is available on table [sys_param_user](https://github.com/giswater/plugin/wiki/sys_param_user).
 ## Fields:
 
 | Column name | Data type | Description | Example | 

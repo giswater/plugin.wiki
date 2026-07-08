@@ -4,4 +4,4 @@ On the other hand, you must remember that some GIS elements (shortpipes, pumps, 
 
 IN addition, node_id, arc_id and sector_id columns for that tables must be filled with ONLY ONE of the elements related on the rule, in order to activate it and send to the model.
 
-[Return to faqs](https://github.com/Giswater/giswater_qgis_plugin/wiki/Faqs)
+[Return to faqs](https://github.com/giswater/plugin/wiki/Faqs)

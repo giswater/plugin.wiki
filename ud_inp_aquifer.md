@@ -17,4 +17,4 @@ Supplies parameters for each unconfined groundwater aquifer in the study area.
 |be | numeric(12,4) |Elevation of the bottom of the aquifer | | | 
 |wte | numeric(12,4) |Water table elevation at start of simulation | | | 
 |umc | numeric(12,4) |Unsaturated zone moisture content at start of simulation (volumetric fraction) | | | 
-|pattern_id | character varying(16) | Id of pattern, defined on [inp_pattern](https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_inp_pattern)| | |
+|pattern_id | character varying(16) | Id of pattern, defined on [inp_pattern](https://github.com/giswater/plugin/wiki/ud_inp_pattern)| | |

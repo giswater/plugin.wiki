@@ -52,5 +52,5 @@ The planned alternatives topology is complex. It may happen that, due to the err
 Unfortunately the configuration is not unified for now. That is why the following table details depending on the analysis process that is needed where the configuration must be carried out:  
 
 <p align="center">
-  <img width="800" src="https://github.com/Giswater/docs/blob/master/github/img/16.png">
+  <img width="800" src="https://github.com/giswater/docs/blob/master/github/img/16.png">
 </p>

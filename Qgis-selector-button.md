@@ -7,10 +7,10 @@ It allows to filter data by:
 *  Hydraulic Sectors (to send them or not to the generation of the hydraulic model)<br>
 
 <p align="center">
-  <img width="400" src="https://github.com/Giswater/docs/blob/master/github/img/selector_btn.JPG">
+  <img width="400" src="https://github.com/giswater/docs/blob/master/github/img/selector_btn.JPG">
 </p><br>
 
-Selector may be modified using [config_param_system](https://github.com/Giswater/giswater_qgis_plugin/wiki/config_param_system) table by changing **json values** for the listed parameters:
+Selector may be modified using [config_param_system](https://github.com/giswater/plugin/wiki/config_param_system) table by changing **json values** for the listed parameters:
 Selector|Parameter|Default values|
 |:---:|:---:|:---:|
 Exploitation| basic_selector_explfrommuni|{"selector":"selector_expl", "selector_id":"expl_id"}|

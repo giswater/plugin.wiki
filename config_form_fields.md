@@ -48,13 +48,13 @@ Of the many columns there is in config_form_fields, the user should only conside
 | Column name | Data type | Description  | Example | Domain values |
 |:---:|:---:|:---:|:---:|:---:|
 | formname | varchar (50) | Name of form to configure | `cat_arc` | |
-| formtype | varchar (50) |Type of form, defined on [config_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/config_typevalue) as _formtype_typevalue_| `form_feature`  |`[form_feature, form_print, form_visit, form_catalog, form_list_footer, form_lot, form_list_header]`|
+| formtype | varchar (50) |Type of form, defined on [config_typevalue](https://github.com/giswater/plugin/wiki/config_typevalue) as _formtype_typevalue_| `form_feature`  |`[form_feature, form_print, form_visit, form_catalog, form_list_footer, form_lot, form_list_header]`|
 | tabname| varchar (50) | Name of a dynamic form tab in which the widget is placed| `data` |`[data, main]` |
 | columnname | varchar (30) | Name of the column in DB|`arctype_id`  |  |
-| layoutname | varchar (16) | Field position respect the different groups of fields in the form, defined on [config_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/config_typevalue) as _layout_name_typevalue_. For more detailes check out the image below| `lyt_data_1` |  `[lyt_top_1, lyt_data_1, lyt_data_2, lyt_data_3, lyt_bot_1, lyt_bot_2]`|
+| layoutname | varchar (16) | Field position respect the different groups of fields in the form, defined on [config_typevalue](https://github.com/giswater/plugin/wiki/config_typevalue) as _layout_name_typevalue_. For more detailes check out the image below| `lyt_data_1` |  `[lyt_top_1, lyt_data_1, lyt_data_2, lyt_data_3, lyt_bot_1, lyt_bot_2]`|
 | layoutorder | integer | Field order within its corresponding layout. They will be sorted in ascending order using the value they have in this field. If two fields with the same layoutname and layout_order values are found, they will obviously overlap within the form. | `13` |  |
-| datatype | varchar (30) | Field data type, defined on [config_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/config_typevalue) as _datatype_typevalue_. Doesn't apply for combo widget types | `string` | `[string, double, date, bytea, boolean, text, integer]` |
-| widgettype | varchar (30) | Type of widget displayed on form, defined on [config_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/config_typevalue) as _widgettype_typevalue_. For more detailes check out (*) additional information  | `combo` | `[datetime, label, nowidget, text, image, typeahead, button, spinbox, check, combo, hyperlink, divider]` |
+| datatype | varchar (30) | Field data type, defined on [config_typevalue](https://github.com/giswater/plugin/wiki/config_typevalue) as _datatype_typevalue_. Doesn't apply for combo widget types | `string` | `[string, double, date, bytea, boolean, text, integer]` |
+| widgettype | varchar (30) | Type of widget displayed on form, defined on [config_typevalue](https://github.com/giswater/plugin/wiki/config_typevalue) as _widgettype_typevalue_. For more detailes check out (*) additional information  | `combo` | `[datetime, label, nowidget, text, image, typeahead, button, spinbox, check, combo, hyperlink, divider]` |
 | label | text | Label of the field in the form and the attribute table. Fully personalized. | `arctype_id` |  |
 | tooltip | text | Text that is displayed if you hover over the field label. Fully personalized. It's recommended to put an english name at the begining of a tooltip in order to identify it easly in case of a translation | `Date used as complementary date`|  |
 | placeholder | text | Sample value to display when the field is empty.  |  `Ex.:annotation`|  |
@@ -70,7 +70,7 @@ Of the many columns there is in config_form_fields, the user should only conside
 | dv_querytext_filterc | text | Name of form to configure  |  ` AND dma.expl_id`|  |
 | stylesheet | json | Json type field that allows graphical customization of the label. For more details check out (*) additional information|`{"label":"color:red; font-weight:bold"}`| |
 | widgetcontrols | json | Allows an advanced control of the form with different options. For more details check out (*) additional information|  `{"setQgisMultiline":true}`|  |
-| widgetfunction | text |  Function related to the widget, defined on [config_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/config_typevalue) as _widgetfunction_typevalue_. As it is a python function it has to be defined in the file core/utils/tools_backend_calls.py. Function may take additional parameters | `{"functionName":"add_document", "parameters":{"sourcewidget", "targetwidget"}}` | `[get_lot, set_visit, get_visit, set_visit_manager_end, set_visit_manager_start, set_print, get_visit_manager, set_previous_form_back, set_visit_manager, set_open_url, get_info_node]` |
+| widgetfunction | text |  Function related to the widget, defined on [config_typevalue](https://github.com/giswater/plugin/wiki/config_typevalue) as _widgetfunction_typevalue_. As it is a python function it has to be defined in the file core/utils/tools_backend_calls.py. Function may take additional parameters | `{"functionName":"add_document", "parameters":{"sourcewidget", "targetwidget"}}` | `[get_lot, set_visit, get_visit, set_visit_manager_end, set_visit_manager_start, set_print, get_visit_manager, set_previous_form_back, set_visit_manager, set_open_url, get_info_node]` |
 | linkedobject | text  | Object name related to the field. For more details check out (*) additional information |  `action_link`| `[NULL, action_workcat, action_catalog, action_link]` |
 | hidden | boolean | If true, widget is hidden from the form and attribute table. | `FALSE` |  |
 | web_layoutorder| integer| Web widget order on a form |  |  |
@@ -80,7 +80,7 @@ Additional information
 --
 _**layoutname**_
 <p align="center">
-  <img width="400" src="https://github.com/Giswater/docs/blob/master/github/img/p09_4.png">
+  <img width="400" src="https://github.com/giswater/docs/blob/master/github/img/p09_4.png">
 </p>
 
 
@@ -128,9 +128,9 @@ Also if the widgettype=''typeahead'' id & idval for querytext they should be the
 
 _**linkedobject**_ <br>
 
-For widgettype **list** - Name of the list located in the [config_form_list](https://github.com/Giswater/giswater_qgis_plugin/wiki/config_form_list) table linked to the widget. In this table you configure the query (querytext) and the client with which it will be called. There are two fields in the table that do not have an associated code at the moment, such as _listtype_, which reffers to the way list is showed: tab (vertical list for a narrow tab) or attributetable (elements in a table view for bigger tabs). It is recommended that lists has prefix _list__.<br>
-For widgettype **image** - Name of the image defined in [sys_image](https://github.com/Giswater/giswater_qgis_plugin/wiki/sys_image) table. It is recommended that lists has prefix _img__.<br>
-For widgettype **text / check / combo / typeahead** - Name of action (optional) linked to the widget (getcatalog e.g.) that is available in the dialog, configured in [config_form_tabs](https://github.com/Giswater/giswater_qgis_plugin/wiki/config_form_tabs). Action names are defined on [config_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/config_typevalue) as _linkedaction_typevalue_. It is recommended that the actions have the name _action__. <br>
+For widgettype **list** - Name of the list located in the [config_form_list](https://github.com/giswater/plugin/wiki/config_form_list) table linked to the widget. In this table you configure the query (querytext) and the client with which it will be called. There are two fields in the table that do not have an associated code at the moment, such as _listtype_, which reffers to the way list is showed: tab (vertical list for a narrow tab) or attributetable (elements in a table view for bigger tabs). It is recommended that lists has prefix _list__.<br>
+For widgettype **image** - Name of the image defined in [sys_image](https://github.com/giswater/plugin/wiki/sys_image) table. It is recommended that lists has prefix _img__.<br>
+For widgettype **text / check / combo / typeahead** - Name of action (optional) linked to the widget (getcatalog e.g.) that is available in the dialog, configured in [config_form_tabs](https://github.com/giswater/plugin/wiki/config_form_tabs). Action names are defined on [config_typevalue](https://github.com/giswater/plugin/wiki/config_typevalue) as _linkedaction_typevalue_. It is recommended that the actions have the name _action__. <br>
 For widgettype **button** - Name of an icon (option) to set on the button with the image associated folder located in the icons/backend/20x20 plugin folder. It is recommended that the names of the icons were simple numbers.png.
 
 ---
@@ -163,18 +163,18 @@ Put color and bold in a field.
 * Value in stylesheet - {"label":"color:blue; font-weight:bold"}
 * Result
 <p align="center">
-  <img width="280" src="https://github.com/Giswater/docs/blob/master/github/img/p09_2.png">
+  <img width="280" src="https://github.com/giswater/docs/blob/master/github/img/p09_2.png">
 </p>
 Color in HTML and change the font size.
 * Value in _stylesheet_ - {"label":"color:#ff3300; font-size: 15px"}
 * Result
 <p align="center">
-  <img width="280" src="https://github.com/Giswater/docs/blob/master/github/img/p09_3.png">
+  <img width="280" src="https://github.com/giswater/docs/blob/master/github/img/p09_3.png">
 </p>
 Put color in the background.
 * Value in _stylesheet_ - {"label":"color:yellow; font-weight:bold; background-color:
 #9999ff"}
 * Result
 <p align="center">
-  <img width="280" src="https://github.com/Giswater/docs/blob/master/github/img/p09_6.png">
+  <img width="280" src="https://github.com/giswater/docs/blob/master/github/img/p09_6.png">
 </p>

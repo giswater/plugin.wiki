@@ -12,7 +12,7 @@ value TRUE the program will not allow arcs with the same start and end node; if 
 In order to talk about state topocontrol we must also consider some of the conditions in relation to the states of the elements. In the following table all types of modifications (insert or update) between arc and node elements are presented. It is worth reminding, that the available states are:
 **0 = Obsolete 1 = Operative 2 = Planified**
 <p align="center">
-  <img width="800" src="https://github.com/Giswater/docs/blob/master/github/img/topocontrol.JPG">
+  <img width="800" src="https://github.com/giswater/docs/blob/master/github/img/topocontrol.JPG">
 </p>
 The state type that has the most restrictive conditions is the planned one. Operating with elements in state = 2 is only possible for users with the role of masterplan or higher and it must be kept in mind that the management of these elements can break the topology.<br>
 First, it is necessary to have at least one record in the plan_psector table, which is used to manage the planning. It is also essential to set a default value for psector. Arcs and nodes will be inserted with this default value in the specific tables: plan_arc_x_psector and plan_node_x_psector. It is important to check the state and doable fields.<br>
@@ -21,14 +21,14 @@ All elements, whether nodes or arcs, which have Operative state and the user cha
 ### Control triggers
 The entire topology and state relation is being controled in real time, while data is being inserted updated or deleted, by two triggers, called  **gw_trg_topocontrol_node** and **gw_trg_topocontrol_arc**. <br>
 Those triggers check the network using some of the parameters set for the system in
-[config_param_system](https://github.com/Giswater/giswater_qgis_plugin/wiki/config_param_system):
+[config_param_system](https://github.com/giswater/plugin/wiki/config_param_system):
 * edit_state_topocontrol
 * edit_topocontrol_disable_error
 * edit_arc_samenode_control
 * edit_arc_searchnodes
 * edit_node_proximity
 
-And some of the parameters set for the user in [config_param_user](https://github.com/Giswater/giswater_qgis_plugin/wiki/config_param_user):
+And some of the parameters set for the user in [config_param_user](https://github.com/giswater/plugin/wiki/config_param_user):
 * edit_disable_statetopocontrol
 * edit_arc_insert_automatic_endpoint
 * plan_psector_vdefault

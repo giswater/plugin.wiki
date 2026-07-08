@@ -7,10 +7,10 @@ Catalog of addresses.
 | Column name | Data type | Description |
 |:---:|:---:|:---:|
 id | character varying(16) | Id of address | | 
-|muni_id | integer | Id of municipality in which address is located, defined on [ext_municipality](https://github.com/Giswater/giswater_qgis_plugin/wiki/ext_municipality) | |
+|muni_id | integer | Id of municipality in which address is located, defined on [ext_municipality](https://github.com/giswater/plugin/wiki/ext_municipality) | |
 |postcode | character varying(16) | Postcode of element's location | | streetaxis_id | character varying(16) | | |
-|streetaxis_id| character varying(16)| Id of street in which address is located, defined on [ext_streetaxis](https://github.com/Giswater/giswater_qgis_plugin/wiki/ext_streetaxis) | |
+|streetaxis_id| character varying(16)| Id of street in which address is located, defined on [ext_streetaxis](https://github.com/giswater/plugin/wiki/ext_streetaxis) | |
 |postnumber | character varying(16) | Post number of the element's location| |
-|plot_id | character varying(16) | Id of plot in which address is located, defined on [ext_plot](https://github.com/Giswater/giswater_qgis_plugin/wiki/ext_plot) | |
+|plot_id | character varying(16) | Id of plot in which address is located, defined on [ext_plot](https://github.com/giswater/plugin/wiki/ext_plot) | |
 |the_geom | geometry(Point,SRID) | Point geometry of element| |
-|expl_id | integer | Id of an exploitation, defined on [exploitation](https://github.com/Giswater/giswater_qgis_plugin/wiki/exploitation)| |  
+|expl_id | integer | Id of an exploitation, defined on [exploitation](https://github.com/giswater/plugin/wiki/exploitation)| |  

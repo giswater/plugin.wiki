@@ -1,13 +1,13 @@
 ### [WS-EPANET]
 To work with it is mandatory to install the WNTR library from US EPA. Here you can find more information:<br/>
-https://github.com/Giswater/gw_epatools_plugin#readme<br/>
+https://github.com/giswater/gw_epatools_plugin#readme<br/>
 
 Once installed by click on the new drop-down menu button of Giswater EPA toolbar you will find this menu:
 
 ### ANALYSIS
-[- Go2epa multicalls](https://github.com/Giswater/giswater_qgis_plugin/wiki/go2epa-multicalls).<br/>
-[- Quantized demands](https://github.com/Giswater/giswater_qgis_plugin/wiki/quantized-demands).<br/>
+[- Go2epa multicalls](https://github.com/giswater/plugin/wiki/go2epa-multicalls).<br/>
+[- Quantized demands](https://github.com/giswater/plugin/wiki/quantized-demands).<br/>
 
 ### CALIBRATION
-[- Emitter calibration](https://github.com/Giswater/giswater_qgis_plugin/wiki/emitter-calibration).<br/>
-[- Head-loss calibration](https://github.com/Giswater/giswater_qgis_plugin/wiki/head-loss-calibration).<br/>
+[- Emitter calibration](https://github.com/giswater/plugin/wiki/emitter-calibration).<br/>
+[- Head-loss calibration](https://github.com/giswater/plugin/wiki/head-loss-calibration).<br/>

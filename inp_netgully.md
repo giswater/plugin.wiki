@@ -9,7 +9,7 @@ Identifies each gully of the drainage system, that is topologicaly considered a 
  y0|numeric(12,4)|Water depth at start of simulation ||
  ysur|numeric(12,4)|Maximum additional head above ground elevation that manhole junction can sustain under surcharge conditions ||
  apond|numeric(12,4)|Area subjected to surface ponding once water depth exceeds ||
- outlet_type|varchar(30)|Type of outlet, defined on [inp_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/inp_typevalue) as inp_typevalue_outlet_|`[FUNCTIONAL/DEPTH, FUNCTIONAL/HEAD, TABULAR/DEPTH, TABULAR/HEAD]`|
+ outlet_type|varchar(30)|Type of outlet, defined on [inp_typevalue](https://github.com/giswater/plugin/wiki/inp_typevalue) as inp_typevalue_outlet_|`[FUNCTIONAL/DEPTH, FUNCTIONAL/HEAD, TABULAR/DEPTH, TABULAR/HEAD]`|
  custom_width|double precision|Customized width||
  custom_length| double precision|Customized length||
  custom_depth| double precision|Customized depth||

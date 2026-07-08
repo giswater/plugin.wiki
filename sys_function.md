@@ -13,6 +13,6 @@ System catalog of functions, with its parameters and permission definition.
 | input_params |  text| Input parameters | `json`||
 | return_type |  text | Type of return  | `json`||
 | descript |  text | Description  | `Check topology assistant. To review how many arcs do not have start or end nodes`||
-| sys_role | text| Role permissions that allows execution of a function, defined on [sys_role](https://github.com/Giswater/giswater_qgis_plugin/wiki/sys_role) | `role_edit`||
+| sys_role | text| Role permissions that allows execution of a function, defined on [sys_role](https://github.com/giswater/plugin/wiki/sys_role) | `role_edit`||
 | sample_query | text| Sample query used to execute function | `{"WS":{"client":{"device":4, "infoType":1, "lang":"ES"}, "feature":{"id":["node_id"]},"data":{}}, "UD":{"client":{"device":4, "infoType":1, "lang":"ES"}, "feature":{"id":["node_id"]},"data":{}}}`||
 |source| text| Function source | `giswater`|`[giswater]`|

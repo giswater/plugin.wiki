@@ -7,7 +7,7 @@ Defines time patterns values used in the simulation
 |id | integer | Id| | |  
 result_id |character varying(16) |Id of the result||
 dma_id | integer | Id of a district metering area, defined on dma
-|pattern_id | character varying(16) | Id of time pattern, defined on [inp_pattern](https://github.com/Giswater/giswater_qgis_plugin/wiki/ws_inp_pattern) | `dma02_estimated`| |   
+|pattern_id | character varying(16) | Id of time pattern, defined on [inp_pattern](https://github.com/giswater/plugin/wiki/ws_inp_pattern) | `dma02_estimated`| |   
  idrow | integer||
 |factor_1 | numeric(12,4) |Multiplier value | `0.1000`| |     
 |factor_2 | numeric(12,4) | Multiplier value| `0.2000`| |   

@@ -12,6 +12,6 @@ Inventory table, that stores id and specific data of features with system id **H
 |  valve | character varying(100) |Valve related to hydrant | |
 |  geom1 | double precision | Vertical dimension of the element | |
 |  geom2 | double precision | Horizontal dimension of the element| |
-|  brand | text | Brand defined on [cat_brand](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_brand),used in case when brand is not specified on node catalog | |
-|  model | text | Model defined on [cat_brand_model](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_brand_model) ,used in case when model is not specified on node catalog| |
+|  brand | text | Brand defined on [cat_brand](https://github.com/giswater/plugin/wiki/cat_brand),used in case when brand is not specified on node catalog | |
+|  model | text | Model defined on [cat_brand_model](https://github.com/giswater/plugin/wiki/cat_brand_model) ,used in case when model is not specified on node catalog| |
 |  hydrant_type| text |Type of hydrant | |

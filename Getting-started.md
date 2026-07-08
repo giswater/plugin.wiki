@@ -5,8 +5,8 @@ In this section you will learn the basic concepts of how to configure the QGIS p
 
 ### QGIS Plugin
 
-* [QGIS Plugin](https://github.com/Giswater/giswater_qgis_plugin/wiki/QGIS-plugin)
-* [QGIS Projects](https://github.com/Giswater/giswater_qgis_plugin/wiki/QGIS-projects)
+* [QGIS Plugin](https://github.com/giswater/plugin/wiki/QGIS-plugin)
+* [QGIS Projects](https://github.com/giswater/plugin/wiki/QGIS-projects)
 
 ### Database model
 
@@ -33,21 +33,21 @@ You need to have permissions to connect to postgreSQL database (compatible versi
 
 
 #### Mandatory information for the project:
-Project works with [catalogs](https://github.com/Giswater/giswater_qgis_plugin/wiki/Catalogs) and you need to fill at least the mandatory ones [materials, node, arc].
+Project works with [catalogs](https://github.com/giswater/plugin/wiki/Catalogs) and you need to fill at least the mandatory ones [materials, node, arc].
 
-The [Inventory Layers](https://github.com/Giswater/giswater_qgis_plugin/wiki/Inventory-tables) are network shape layers, which also includes some mandatory and optional fields that you must know.
+The [Inventory Layers](https://github.com/giswater/plugin/wiki/Inventory-tables) are network shape layers, which also includes some mandatory and optional fields that you must know.
 
-Project also uses [mapzones](https://github.com/Giswater/giswater_qgis_plugin/wiki/Mapzones) and you need to create at least the mandatory ones [macroexplotation, exploitation, municipality, sector, dma].
+Project also uses [mapzones](https://github.com/giswater/plugin/wiki/Mapzones) and you need to create at least the mandatory ones [macroexplotation, exploitation, municipality, sector, dma].
 
-Finally, you need to know mains about the [selectors strategy](https://github.com/Giswater/giswater_qgis_plugin/wiki/Selector-tables) of Giswater
+Finally, you need to know mains about the [selectors strategy](https://github.com/giswater/plugin/wiki/Selector-tables) of Giswater
 
-To start now, take a look on [Start from scratch](https://github.com/Giswater/giswater_qgis_plugin/wiki/Start-from-Scratch:-Installing-Giswater-and-steps-to-create-an-empty-project) and enjoy it!
+To start now, take a look on [Start from scratch](https://github.com/giswater/plugin/wiki/Start-from-Scratch:-Installing-Giswater-and-steps-to-create-an-empty-project) and enjoy it!
 
-Another option is start with Giswater loading inp file. Although this is a beta functionality, you can take a look on [Import inp file debug mode](https://github.com/Giswater/giswater_qgis_plugin/wiki/import-inp-file-debug-mode) for more info!
+Another option is start with Giswater loading inp file. Although this is a beta functionality, you can take a look on [Import inp file debug mode](https://github.com/giswater/plugin/wiki/import-inp-file-debug-mode) for more info!
 
 #### Useful tips:
 * With mapzones and catalogs well-defined (at least the mandatory ones) you can insert your first two nodes. After that arc can be inserted too.
-A little bit about [config](https://github.com/Giswater/giswater_qgis_plugin/wiki/Config) options
+A little bit about [config](https://github.com/giswater/plugin/wiki/Config) options
 
 #### FAQ's:
-Maybe your question have been asked before [FAQ's](https://github.com/Giswater/giswater_qgis_plugin/wiki/FAQs)
+Maybe your question have been asked before [FAQ's](https://github.com/giswater/plugin/wiki/FAQs)

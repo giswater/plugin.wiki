@@ -8,5 +8,5 @@ Table with percentage definition of pavement cover of arc.
 |:---:|:---:|:---:|:---:|
 | id |serial | Id ||
 | arc_id |character varying(16) | Id of arc||
-| pavcat_id |character varying(16)| Id of catalog of pavements, defined on [cat_pavement](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_pavement)|`Asphalt`|
+| pavcat_id |character varying(16)| Id of catalog of pavements, defined on [cat_pavement](https://github.com/giswater/plugin/wiki/cat_pavement)|`Asphalt`|
 | percent |numeric(3,2) |Percentage of arc covered by pavement. The same arc_id can have several pavements. The percentages must add up to 1|`0.7`|

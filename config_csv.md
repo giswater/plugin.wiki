@@ -5,7 +5,7 @@ Table with configuration of import csv qgis button.
 
 | Column name | Data type | Description | Example | 
 |:---:|:---:|:---:|:---:|
-| fid| integer | Process id, defined on [sys_fprocess](https://github.com/Giswater/giswater_qgis_plugin/wiki/sys_fprocess) | `154` ||
+| fid| integer | Process id, defined on [sys_fprocess](https://github.com/giswater/plugin/wiki/sys_fprocess) | `154` ||
 | alias| text | Name of the import |`Import visit lot` ||
 | descript| text| Description | The csv file must contains next columns on same position: feature_id, feature_type, visitclass_id, lot_id, status (4 is finished), date (AAAA/MM/DD), param1, param2||
 | functionname| character varying(50) | Function that performs the import of data |`gw_fct_import_omvisitlot` ||

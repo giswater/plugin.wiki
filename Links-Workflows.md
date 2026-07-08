@@ -1,6 +1,6 @@
 ### The system architecture is:
 
-![](https://github.com/Giswater/docs/blob/master/github/img/links_workflow.png)
+![](https://github.com/giswater/docs/blob/master/github/img/links_workflow.png)
 
 This workflow acts in combination of stored procedures and trigger functions in order to solve links management acording this rules:
 

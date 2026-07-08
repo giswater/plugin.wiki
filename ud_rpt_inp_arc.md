@@ -14,10 +14,10 @@ id |serial4 |Id|
 |elevmax2| numeric(12, 3)| Description || 
 |arc_type| character varying(30)|Type of arc||
 |arccat_id| character varying(30)|Id of arc catalog|| 
-|epa_type| character varying(16)|Node type related to EPA classification, defined on [sys_feature_epa_type](https://github.com/Giswater/giswater_qgis_plugin/wiki/sys_feature_epa_type) || 
+|epa_type| character varying(16)|Node type related to EPA classification, defined on [sys_feature_epa_type](https://github.com/giswater/plugin/wiki/sys_feature_epa_type) || 
 |sector_id| integer |Id of a hydraulic sector|| 
 |state | smallint |Main state of element||
-|state_type| smallint |Substate of element, defined on [value_state_type](https://github.com/Giswater/giswater_qgis_plugin/wiki/value_state_type)||
+|state_type| smallint |Substate of element, defined on [value_state_type](https://github.com/giswater/plugin/wiki/value_state_type)||
 |annotation| character varying(254)|Description|| 
 |length| numeric(12, 3)|Length of arc|| 
 |n |numeric(12, 3)| Description || 

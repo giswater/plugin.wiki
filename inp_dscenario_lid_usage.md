@@ -5,7 +5,7 @@
 | Column name | Data type | Description | Domain values|
 |:---:|:---:|:---:|:---:|
 |dscenario_id | integer|Id of dscenario | | | 
-|subc_id| character varying(16)|Id of subcatchment, defined on [inp_subcatchment](https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_inp_subcatchment)||
+|subc_id| character varying(16)|Id of subcatchment, defined on [inp_subcatchment](https://github.com/giswater/plugin/wiki/ud_inp_subcatchment)||
 |lidco_id| character varying(16)|Id of lid||
 |numelem| smallint|Number of elements that are assigned to the subcacthment||
 |area| numeric(16,6)|The area of each replicate unit||

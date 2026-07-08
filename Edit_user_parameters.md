@@ -1,6 +1,6 @@
 ## Common for WS & UD:
 
-**edit_addfield_p1_vdefault** - Default value of addfield with id 1 in a [sys_addfields](https://github.com/Giswater/giswater_qgis_plugin/wiki/sys_addfields)<br>
+**edit_addfield_p1_vdefault** - Default value of addfield with id 1 in a [sys_addfields](https://github.com/giswater/plugin/wiki/sys_addfields)<br>
 
 **edit_arc_category_vdefault** - Default value of category type for arc<br>
 

@@ -5,8 +5,8 @@ Identifies each storage node of the drainage system.
 | Column name | Data type | Description | Domain values |
 |:---:|:---:|:---:|:---:|
 |node_id | character varying(50)|Id of node | | |  
-|storage_type | character varying(18)|Type of storage, defined on [inp_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/inp_typevalue) as _inp_typevalue_storage_|`FUNCTIONAL, TABULAR` | |  
-|curve_id | character varying(16)|Id of curve, defined on [inp_curve](https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_inp_curve)| | |  
+|storage_type | character varying(18)|Type of storage, defined on [inp_typevalue](https://github.com/giswater/plugin/wiki/inp_typevalue) as _inp_typevalue_storage_|`FUNCTIONAL, TABULAR` | |  
+|curve_id | character varying(16)|Id of curve, defined on [inp_curve](https://github.com/giswater/plugin/wiki/ud_inp_curve)| | |  
 |a1 | numeric(12,4)|Coefficient of FUNCTIONAL relation between surface area and depth | | |  
 |a2 | numeric(12,4)|Exponent of FUNCTIONAL relation between surface area and depth | | |  
 |a0 | numeric(12,4)|Constant of FUNCTIONAL relation between surface area and depth | | |  

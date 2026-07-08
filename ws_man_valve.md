@@ -21,11 +21,11 @@ Inventory table, that stores id and specific data of features with system id **V
 |  exit_type | character varying(100)| Outlet type|
 |  exit_code | integer| Outlet  code |
 |  drive_type | character varying(100)|Bypass type |
-|  cat_valve2 | character varying(30)| Second valve, defined on [cat_node](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_node)|
+|  cat_valve2 | character varying(30)| Second valve, defined on [cat_node](https://github.com/giswater/plugin/wiki/cat_node)|
 |  ordinarystatus | smallint| Default valve status (opened or closed) under normal conditions |
 |  shutter | text| Shutter  |
-| brand | text | Brand defined on [cat_brand](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_brand),used in case when brand is not specified on node catalog | |
-|  model | text | Model defined on [cat_brand_model](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_brand_model), used in case when model is not specified on node catalog| |
-| brand2 | text | Second valve brand defined on [cat_brand](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_brand),used in case when brand is not specified on node catalog | |
-|  model2 | text | Second valve model defined on [cat_brand_model](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_brand_model), used in case when model is not specified on node catalog| |
+| brand | text | Brand defined on [cat_brand](https://github.com/giswater/plugin/wiki/cat_brand),used in case when brand is not specified on node catalog | |
+|  model | text | Model defined on [cat_brand_model](https://github.com/giswater/plugin/wiki/cat_brand_model), used in case when model is not specified on node catalog| |
+| brand2 | text | Second valve brand defined on [cat_brand](https://github.com/giswater/plugin/wiki/cat_brand),used in case when brand is not specified on node catalog | |
+|  model2 | text | Second valve model defined on [cat_brand_model](https://github.com/giswater/plugin/wiki/cat_brand_model), used in case when model is not specified on node catalog| |
 |  valve_type|text|Type of valve|

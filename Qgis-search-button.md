@@ -1,4 +1,4 @@
-Giswater QGIS plugin allows searching for different elements of the network by using a search tool, located on basic toolbar. The way feature is search on the database may be configured by user on the [config_param_system](https://github.com/Giswater/giswater_qgis_plugin/wiki/config_param_system) table.
+Giswater QGIS plugin allows searching for different elements of the network by using a search tool, located on basic toolbar. The way feature is search on the database may be configured by user on the [config_param_system](https://github.com/giswater/plugin/wiki/config_param_system) table.
 
 Search|Parameter|Default values|
 |:---:|:---:|:---:|

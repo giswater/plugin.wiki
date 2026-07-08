@@ -15,5 +15,5 @@ Inventory table, that stores id and specific data of features with system id **P
 |elev_height | numeric(12,4) | Elevation difference in the installation | |
 |name | character varying(50) | Name of the installation| |
 |pump_number | integer | Number of pumps in the installation| |
-| brand | text | Brand defined on [cat_brand](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_brand),used in case when brand is not specified on node catalog | |
-|  model | text | Model defined on [cat_brand_model](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_brand_model), used in case when model is not specified on node catalog| |
+| brand | text | Brand defined on [cat_brand](https://github.com/giswater/plugin/wiki/cat_brand),used in case when brand is not specified on node catalog | |
+|  model | text | Model defined on [cat_brand_model](https://github.com/giswater/plugin/wiki/cat_brand_model), used in case when model is not specified on node catalog| |

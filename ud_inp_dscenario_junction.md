@@ -5,7 +5,7 @@ Defines each junction properties in the selected alternative.
 
 | Column name | Data type | Description |
 |:---:|:---:|:---:|
-|dscenario_id| integer |Id of demand scenario, defined on [cat_dscenario](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_dscenario)| |     
+|dscenario_id| integer |Id of demand scenario, defined on [cat_dscenario](https://github.com/giswater/plugin/wiki/cat_dscenario)| |     
 | node_id | character varying(50) |Id of node | | |     
 | y0 | numeric(12,4) | Water depth at start of simulation| | |   
 | ysur | numeric(12,4) |Maximum additional head above ground elevation that manhole junction can sustain under surcharge conditions | | | 

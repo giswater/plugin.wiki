@@ -21,10 +21,10 @@ For more info read the topology rules between links and other network elements o
 |exit_elev| numeric(12, 3)|Water level at connection point|
 |sector_id| int4|Id of sector|
 |dma_id| int4|Id if DMA|
-|fluid_type| varchar(16)|Function of the element, defined on [man_type_fluid](https://github.com/Giswater/giswater_qgis_plugin/wiki/man_type_fluid)|
+|fluid_type| varchar(16)|Function of the element, defined on [man_type_fluid](https://github.com/giswater/plugin/wiki/man_type_fluid)|
 |presszone_id| varchar(16)|Id if Presszone|
 |dqa_id| int4|Id if DQA|
 |minsector_id| int4|Id of a minimum sector|
-|expl_id2| integer|Id of a second exploitation, defined on [exploitation](https://github.com/Giswater/giswater_qgis_plugin/wiki/exploitation)|
+|expl_id2| integer|Id of a second exploitation, defined on [exploitation](https://github.com/giswater/plugin/wiki/exploitation)|
 
 

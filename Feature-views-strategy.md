@@ -1,7 +1,7 @@
 The strategic issue for giswater is to manage filters on database and to provide all information related to the feature.<br>
 As a result, views using a current_user() capability of PostgreSQL and doing lots of JOINS are defined to work with. <br>
 The system architecture is:
-![](https://github.com/Giswater/docs/blob/master/github/img/views_strategy.png)
+![](https://github.com/giswater/docs/blob/master/github/img/views_strategy.png)
 
 **Source tables:** Here you can find the source data.<br>
 

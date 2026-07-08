@@ -31,7 +31,7 @@ It’s important to put an alias ‘id’ on field that is for example and ident
 From the configuration defined above the following form is going to be created:
 
 <p align="center">
-  <img width="800" src="https://github.com/Giswater/docs/blob/master/github/img/create_fct.png">
+  <img width="800" src="https://github.com/giswater/docs/blob/master/github/img/create_fct.png">
 </p>
 
 

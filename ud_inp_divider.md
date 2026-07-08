@@ -5,9 +5,9 @@ Identifies each flow divider node of the drainage system. Flow dividers are junc
 | Column name | Data type | Description | Domain values|
 |:---:|:---:|:---:|:---:|
 |node_id | character varying(50)| Id of node | | |  
-|divider_type | character varying(18)|Type of divider, defined on [inp_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/inp_typevalue) as _inp_typevalue_divider_ |`[CUTOFF, OVERFLOW, TABULAR, WEIR` | |  
+|divider_type | character varying(18)|Type of divider, defined on [inp_typevalue](https://github.com/giswater/plugin/wiki/inp_typevalue) as _inp_typevalue_divider_ |`[CUTOFF, OVERFLOW, TABULAR, WEIR` | |  
 |arc_id | character varying(50)| Id of arc| | |  
-|curve_id | character varying(16)|Id of curve, defined on [inp_curve]((https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_inp_curve))| | |  
+|curve_id | character varying(16)|Id of curve, defined on [inp_curve]((https://github.com/giswater/plugin/wiki/ud_inp_curve))| | |  
 |qmin | numeric(16,6)| Flow at which diversion begins, for cutoff or weir divider| | |  
 |ht | numeric(12,4)| Height of weir divider| | |  
 |cd | numeric(12,4)| Discharge coefficient for weir divider| | |  

@@ -20,8 +20,8 @@ be treated as specific nodes.
 **Urban drainage networks**
 * **Outfall** In case of urban drainage networks there are only one object who defines the whole mapzones. The object is outfall and the mapzones is called [DRAINZONE] which involves the whole catchment area upstream of the outfall
 
-As a result, five diferent types of [zonifications](https://github.com/Giswater/giswater_qgis_plugin/wiki/Functional-mapzones-basics) are avaliable. When system works, in case of insert a new feature, it's necessary to know how the [default values](https://github.com/Giswater/giswater_qgis_plugin/wiki/Functional-mapzones-default-values) of mapzones are managed in order to propose the correct value on dialog after clicking on the map and before inserting data into the system.
+As a result, five diferent types of [zonifications](https://github.com/giswater/plugin/wiki/Functional-mapzones-basics) are avaliable. When system works, in case of insert a new feature, it's necessary to know how the [default values](https://github.com/giswater/plugin/wiki/Functional-mapzones-default-values) of mapzones are managed in order to propose the correct value on dialog after clicking on the map and before inserting data into the system.
 
-On the other hand, the [Mapzones algorithm](https://github.com/Giswater/giswater_qgis_plugin/wiki/Mapzones-algorithm) can be executed after completing the [configuration process](https://github.com/Giswater/giswater_qgis_plugin/wiki/Mapzones-config). Amazing functionalities. Check it!!!<br><br>
+On the other hand, the [Mapzones algorithm](https://github.com/giswater/plugin/wiki/Mapzones-algorithm) can be executed after completing the [configuration process](https://github.com/giswater/plugin/wiki/Mapzones-config). Amazing functionalities. Check it!!!<br><br>
 
 #Enjoy it!!!

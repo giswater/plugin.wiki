@@ -5,7 +5,7 @@ Factor values of patterns.
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
 |id | serial |Id | | |  
-|pattern_id | character varying(16) |Id of a pattern, defined on [inp_patetrn](https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_inp_pattern) | | |   
+|pattern_id | character varying(16) |Id of a pattern, defined on [inp_patetrn](https://github.com/giswater/plugin/wiki/ud_inp_pattern) | | |   
 |factor_1 | numeric(12,4) |Factor value | | |     
 |factor_2 | numeric(12,4) |Factor value | | |   
 |factor_3 | numeric(12,4) |Factor value | | |   

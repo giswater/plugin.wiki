@@ -5,7 +5,7 @@ Defines time patterns values.
 | Column name | Data type | Description | Example |
 |:---:|:---:|:---:|:---:|
 |id | integer | Id| | |  
-|pattern_id | character varying(16) | Id of time pattern, defined on [inp_pattern](https://github.com/Giswater/giswater_qgis_plugin/wiki/ws_inp_pattern) | `dma02_estimated`| |   
+|pattern_id | character varying(16) | Id of time pattern, defined on [inp_pattern](https://github.com/giswater/plugin/wiki/ws_inp_pattern) | `dma02_estimated`| |   
 |factor_1 | numeric(12,4) |Multiplier value | `0.1000`| |     
 |factor_2 | numeric(12,4) | Multiplier value| `0.2000`| |   
 |factor_3 | numeric(12,4) |Multiplier value | `0.4000`| |   

@@ -1,5 +1,5 @@
 Giswater has implemented a notification system, which allows communication between database and python in order tu refresh layers on QGIS.<br>
-It consists of a configuration made on [sys_table](https://github.com/Giswater/giswater_qgis_plugin/wiki/sys_table), field _notify_action_ and a trigger **gw_trg_notify**, which manages the notification process.
+It consists of a configuration made on [sys_table](https://github.com/giswater/plugin/wiki/sys_table), field _notify_action_ and a trigger **gw_trg_notify**, which manages the notification process.
 
 Here there are two examples of tables and it's notify_action:
 * **ext_streetaxis**: [{"channel":"desktop","name":"refresh_attribute_table", "enabled":"true", "trg_fields":"id","featureType":["arc", "node", "connec","v_ext_plot","v_ext_address"]}]

@@ -7,10 +7,10 @@ Table with basic data of planification sector.
 |:---:|:---:|:---:|:---:|
 psector_id |integer |Id|`1`|
   name | character varying(50)  |Name of planification sector|`Masterplan 01`|
-  psector_type | integer |Type of psector, defined on [plan_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/plan_typevalue) as _psector_type_|`Planified`|
+  psector_type | integer |Type of psector, defined on [plan_typevalue](https://github.com/giswater/plugin/wiki/plan_typevalue) as _psector_type_|`Planified`|
   descript | text |Description||
-  expl_id |integer  | Id of an exploitation, defined on [exploitation](https://github.com/Giswater/giswater_qgis_plugin/wiki/exploitation)| |  
-  priority | character varying(16)|Priority of sector execution, defined on [plan_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/plan_typevalue) as _value_priority_|`HIGH_PRIORITY`|
+  expl_id |integer  | Id of an exploitation, defined on [exploitation](https://github.com/giswater/plugin/wiki/exploitation)| |  
+  priority | character varying(16)|Priority of sector execution, defined on [plan_typevalue](https://github.com/giswater/plugin/wiki/plan_typevalue) as _value_priority_|`HIGH_PRIORITY`|
   text1 | text |Additional information||
   text2 | text |Additional information||
   observ | text |Description||
@@ -23,7 +23,7 @@ psector_id |integer |Id|`1`|
   active | boolean|If true, sector is being used||
   the_geom | geometry(MultiPolygon,SRID)|Multi polygon geometry of sector| | | |
   enable_all | boolean |If true, visualize obsolete state on features related to psector||
-  status | integer |Status of planification sector, defined on [plan_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/plan_typevalue) as  _psector_status_|`EXECUTED`|
+  status | integer |Status of planification sector, defined on [plan_typevalue](https://github.com/giswater/plugin/wiki/plan_typevalue) as  _psector_status_|`EXECUTED`|
   ext_code | character varying(50)|External code of planification||
   text3 | text |Additional information||
   text4 | text |Additional information||

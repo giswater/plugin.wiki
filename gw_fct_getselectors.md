@@ -8,12 +8,12 @@ SELECT gw_fct_getselectors($${
 "form":{"currentTab":"tab_exploitation"}, "feature":{}, 
 "data":{"filterFields":{}, "pageInfo":{}, "selectorType":"selector_basic" ,"filterText":"1"}}$$);
 ```
-**Common input parameters:**[ (`client`, `form`, `feature`)](https://github.com/Giswater/giswater_qgis_plugin/wiki/PLpgSQL-function-input-parameters)
+**Common input parameters:**[ (`client`, `form`, `feature`)](https://github.com/giswater/plugin/wiki/PLpgSQL-function-input-parameters)
 
 **Specific input parameters:** (`data`)<br/> 
 We always work with names as much autodocumented as possible. If you feel some else please request it to info@giswater.org.
 
-**Common output parameters:**[ (`status`, `message`, `version`)](https://github.com/Giswater/giswater_qgis_plugin/wiki/PLpgSQL-function-output-parameters)
+**Common output parameters:**[ (`status`, `message`, `version`)](https://github.com/giswater/plugin/wiki/PLpgSQL-function-output-parameters)
 
 **Specific output parameters:** (`body`)<br/> 
 We always work with names as much autodocumented as possible. If you feel some else please request it to info@giswater.org.

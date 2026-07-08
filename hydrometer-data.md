@@ -3,12 +3,12 @@ Definition of the relation between dma, period and pattern.
 | Column name | Data type | Description |Example|
 |:---:|:---:|:---:|:---:|
 | id| integer| Id | `1` |
-| dma_id| character varying (16) | Id of the [dma](https://github.com/Giswater/giswater_qgis_plugin/wiki/dma)| `dma1` |
-| cat_period_id| character varying (100) | Id of a period, defined on table [ext_cat_period](https://github.com/Giswater/giswater_qgis_plugin/wiki/hydrometer-catalogs) |  |
+| dma_id| character varying (16) | Id of the [dma](https://github.com/giswater/plugin/wiki/dma)| `dma1` |
+| cat_period_id| character varying (100) | Id of a period, defined on table [ext_cat_period](https://github.com/giswater/plugin/wiki/hydrometer-catalogs) |  |
 | effc| double precision |   |
 | minc| double precision | |  |
 | maxc| double precision| |  |
-| pattern_id | character varying (16) | Id of a pattern, defined on table [inp_pattern](https://github.com/Giswater/giswater_qgis_plugin/wiki/ws_inp_pattern)|`pattern_01`|
+| pattern_id | character varying (16) | Id of a pattern, defined on table [inp_pattern](https://github.com/giswater/plugin/wiki/ws_inp_pattern)|`pattern_01`|
 | pattern_volume| double precision||  |
 | avg_press| numeric|Average pressure|  |
 
@@ -27,16 +27,16 @@ Definition of the hydrometers.
 |start_date |date|Turn on date|  |
 |hydro_number |text| Serial number of a hydrometer|  |
 |identif |text| Additional field for hydrometer identification |  |
-|state_id |smallint|State of the hydrometer, defined on table [ext_rtc_hydrometer_state](https://github.com/Giswater/giswater_qgis_plugin/wiki/hydrometer-catalogs)|  |
-|expl_id |integer|Exploitation id, defined on table [exploitation](https://github.com/Giswater/giswater_qgis_plugin/wiki/exploitation) |  |
+|state_id |smallint|State of the hydrometer, defined on table [ext_rtc_hydrometer_state](https://github.com/giswater/plugin/wiki/hydrometer-catalogs)|  |
+|expl_id |integer|Exploitation id, defined on table [exploitation](https://github.com/giswater/plugin/wiki/exploitation) |  |
 |connec_id |character varying(30)|Relation between hydrometer and field customer_code from the table connec|  |
 |hydrometer_customer_code |character varying(30)|Code from the CRM progrram|  |
 |plot_code| integer|Code of the building|  |
-|priority_id |integer| Id of hydrometer's priority, defined on [ext_cat_hydrometer_priority](https://github.com/Giswater/giswater_qgis_plugin/wiki/hydrometer-catalogs) |  |
-|catalog_id| integer|Id of hydrometer's catalog, defined on [ext_cat_hydrometer](https://github.com/Giswater/giswater_qgis_plugin/wiki/hydrometer-catalogs) |  |
-|category_id| integer|Id of hydrometer's category, defined on [ext_hydrometer_category](https://github.com/Giswater/giswater_qgis_plugin/wiki/hydrometer-catalogs) |  |
+|priority_id |integer| Id of hydrometer's priority, defined on [ext_cat_hydrometer_priority](https://github.com/giswater/plugin/wiki/hydrometer-catalogs) |  |
+|catalog_id| integer|Id of hydrometer's catalog, defined on [ext_cat_hydrometer](https://github.com/giswater/plugin/wiki/hydrometer-catalogs) |  |
+|category_id| integer|Id of hydrometer's category, defined on [ext_hydrometer_category](https://github.com/giswater/plugin/wiki/hydrometer-catalogs) |  |
 |crm_number| integer|Additional customer number from CRM program|  |
-|muni_id |integer|Id of the municipality, defined on table [ext_municipality](https://github.com/Giswater/giswater_qgis_plugin/wiki/ext_municipality)|  |
+|muni_id |integer|Id of the municipality, defined on table [ext_municipality](https://github.com/giswater/plugin/wiki/ext_municipality)|  |
 |address1 |text|Direction of the customer|  |
 |address2 |text|Direction of the customer|  |
 |address3 |text|Direction of the customer|  |
@@ -61,9 +61,9 @@ Definition of the hydrometers.
 |avg| double precision|Average water cunsumption|  |
 |sum |double precision|Sum of the water cunsumption|  |
 |custom_sum |double precision|Custom value of sum of the water cunsumption |  |
-|cat_period_id | character varying(16)|Id of a period, defined on table [ext_cat_period](https://github.com/Giswater/giswater_qgis_plugin/wiki/hydrometer-catalogs)||  |
+|cat_period_id | character varying(16)|Id of a period, defined on table [ext_cat_period](https://github.com/giswater/plugin/wiki/hydrometer-catalogs)||  |
 |value_date| date| Date of data collection|  |
-|pattern_id |character varying(16)|Id of a pattern, defined on table [inp_pattern ](https://github.com/Giswater/giswater_qgis_plugin/wiki/ws_inp_pattern )|
+|pattern_id |character varying(16)|Id of a pattern, defined on table [inp_pattern ](https://github.com/giswater/plugin/wiki/ws_inp_pattern )|
 |value_type |integer| Type of the collected data, defined on table crm_typevalue as crm_value_type| `estimated, real` |
 |value_status |integer|Status of the collected data, defined on table crm_typevalue as crm_value_status| `linked, deleted` |
 |value_state |integer|State of the collected data, defined on table crm_typevalue as crm_value_state|`confirmed, completed` |

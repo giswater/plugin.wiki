@@ -8,12 +8,12 @@ SELECT gw_fct_setcoordinates($${
 "feature":{}, 
 "data":{"x":"419528.73597232", "y":"4576490.8982585", "epsg":"25831", "device":3, "zoom_ratio":"0.14912394710811", "id":"78", "form_id":"F41"}}$$);
 ```
-**Common input parameters:**[ (`client`, `form`, `feature`)](https://github.com/Giswater/giswater_qgis_plugin/wiki/PLpgSQL-function-input-parameters)
+**Common input parameters:**[ (`client`, `form`, `feature`)](https://github.com/giswater/plugin/wiki/PLpgSQL-function-input-parameters)
 
 **Specific input parameters:** (`data`)<br/> 
 We always work with names as much autodocumented as possible. If you feel some else please request it to info@giswater.org.
 
-**Common output parameters:**[ (`status`, `message`, `version`)](https://github.com/Giswater/giswater_qgis_plugin/wiki/PLpgSQL-function-output-parameters)
+**Common output parameters:**[ (`status`, `message`, `version`)](https://github.com/giswater/plugin/wiki/PLpgSQL-function-output-parameters)
 
 **Specific output parameters:** (`body`)<br/> 
 We always work with names as much autodocumented as possible. If you feel some else please request it to info@giswater.org.

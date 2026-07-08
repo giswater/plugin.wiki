@@ -9,7 +9,7 @@ The value on field **feature_type** is obligatory as it defines to which type va
 | id | serial | Id | |
 | function_type| character varying(50) | Type name |`Pavement` |
 | feature_type| character varying(30) | Feature type to which value is related | 'NODE'|
-| featurecat_id| character varying(300)| List of featurecats to which value is related, defined on [cat_feature](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_feature) |`{CIRC_MANHOLE, VALVE}` |
+| featurecat_id| character varying(300)| List of featurecats to which value is related, defined on [cat_feature](https://github.com/giswater/plugin/wiki/cat_feature) |`{CIRC_MANHOLE, VALVE}` |
 | observ| character varying(150) | Description | |
 | active | boolean | If true, catalog value is being used |`TRUE` |
 

@@ -8,7 +8,7 @@ Table of relations between connecs and planification sectors.
 id | serial  |Id||
   connec_id | character varying(16)  |Id of connec included into psector||
   arc_id | character varying(16)|Id of arc to which new connec is connected||
-psector_id | integer  |Id of psector, defined on [plan_psector](https://github.com/Giswater/giswater_qgis_plugin/wiki/plan_psector)||
+psector_id | integer  |Id of psector, defined on [plan_psector](https://github.com/giswater/plugin/wiki/plan_psector)||
   state | smallint  |State of feature inside psector||
   doable | boolean  |If true, feature value enters into calculation of psector budget||
   descript | character varying(254) |Description||

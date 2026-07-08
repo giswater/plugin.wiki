@@ -29,7 +29,7 @@ Activate the system variable so that the class graph can be realized.
 2. In the _**cat_feature_node table**_, _node_type (v3.3)_, each type of node has defined graph_delimiter. The sample has:
 
 <p align="center">
-  <img width="1000" src="https://github.com/Giswater/docs/blob/master/github/img/example_graf_delimiter.png">
+  <img width="1000" src="https://github.com/giswater/docs/blob/master/github/img/example_graf_delimiter.png">
 </p>
 
 3. Valve configuration table _**config_valve**_, _anl_mincut_selector_valve (v3.3)_ defines the valves that act as stoppers.
@@ -39,7 +39,7 @@ Activate the system variable so that the class graph can be realized.
 1) In QGIS insert a **new node** in the desired location. The type of node must be the one, that in the _**cat_feature_node**_ table has value '**DMA**' in the column _graph_delimiter_, as this column establishes which areas of the map are delimited by different types of nodes. If we want to create **different** area than dma, it's just necessary to insert a node that is a delimiter of the desired area. For DMA it will usually be 'METER' type node.
 
 <p align="center">
-  <img width="550" src="https://github.com/Giswater/docs/blob/master/github/img/13.2_a.png">
+  <img width="550" src="https://github.com/giswater/docs/blob/master/github/img/13.2_a.png">
 </p>
 
 
@@ -64,7 +64,7 @@ In **stopper** (optional) put, if it's the case, those nodes on which you want t
 Use Giswater toolbox to recalculate the mapzones with the modifications that has been made for DMA, by selecting the desired shape of the geometry.
 
 <p align="center">
-  <img width="900" src="https://github.com/Giswater/docs/blob/master/github/img/13.2_b.png">
+  <img width="900" src="https://github.com/giswater/docs/blob/master/github/img/13.2_b.png">
 </p>
 
 An alternative to using the Giswater toolbox, is to execute the function directly from the database, making a call such as:
@@ -77,11 +77,11 @@ An alternative to using the Giswater toolbox, is to execute the function directl
 where:
 
 <p align="center">
-  <img width="800" src="https://github.com/Giswater/docs/blob/master/github/img/13.2_c.png">
+  <img width="800" src="https://github.com/giswater/docs/blob/master/github/img/13.2_c.png">
 </p>
 
 Once the **process is finished**, double check the geometries of the **dma**. In our example, the geometry has been generated for the new dma that has a new FLOWMETER as a delimiter node.
 
 <p align="center">
-  <img width="550" src="https://github.com/Giswater/docs/blob/master/github/img/13.2_d.png">
+  <img width="550" src="https://github.com/giswater/docs/blob/master/github/img/13.2_d.png">
 </p>

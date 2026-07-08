@@ -11,7 +11,7 @@
 | exit_id | varchar(16) | Id of the element where the link connects | |
 | exit_type | varchar(16) | Outlet type | |
 | userdefined_geom | bool | Sets whether the link geometry is manually modified by the user or is a straight line to the connection point | |
-| state | int2 | Main state of element, defined on [value_state](https://github.com/Giswater/giswater_qgis_plugin/wiki/value_state) | |
+| state | int2 | Main state of element, defined on [value_state](https://github.com/giswater/plugin/wiki/value_state) | |
 | expl_id  | int4 | Id of exploitation | |
 | the_geom| int4 | public.geometry(linestring, 25831) |Point geometry of element |
 | tstamp| timestamp| Date and time of data insert | |	
@@ -19,7 +19,7 @@
 | exit_elev | numeric(12, 3) | Water level at connection point| |	
 | sector_id | int4  | Id of sector| |	
 | dma_id | int4  | Id of DMA| |	
-| fluid_type | varchar(16)  | Function of the element, defined on [man_type_fluid](https://github.com/Giswater/giswater_qgis_plugin/wiki/man_type_fluid)| |	
+| fluid_type | varchar(16)  | Function of the element, defined on [man_type_fluid](https://github.com/giswater/plugin/wiki/man_type_fluid)| |	
 | presszone_id | varchar(16)| Id of presszone| |	
 | dqa_id | int4 | Id of dqa| |
 | minsector_id | int4 | Id of minsector| |

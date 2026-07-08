@@ -8,10 +8,10 @@ Table of events, where value of each event parameter is stored.
 |:---:|:---:|:---:|:---:|
 id |  bigserial | Id | | |   
 event_code | character varying(16) | External code of visit| | |
-visit_id | bigint | Id of visit related to events, defined on [om_visit](https://github.com/Giswater/giswater_qgis_plugin/wiki/om_visit) | | |  
+visit_id | bigint | Id of visit related to events, defined on [om_visit](https://github.com/giswater/plugin/wiki/om_visit) | | |  
 position_id | character varying(50) | | | |
 position_value | double precision | | | |
-parameter_id | character varying(50) | Id of event parameter, defined on [config_visit_parameter](https://github.com/Giswater/giswater_qgis_plugin/wiki/config_visit_parameter)| | | 
+parameter_id | character varying(50) | Id of event parameter, defined on [config_visit_parameter](https://github.com/giswater/plugin/wiki/config_visit_parameter)| | | 
 value | text | Value of the parameter| | |
 value1 | integer | Additional value of parameter| | |
 value2 | integer | Additional value of parameter| | |

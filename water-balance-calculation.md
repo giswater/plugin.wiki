@@ -1,9 +1,9 @@
 ## Water balance calculation
 
-The water balance calculation (function `ws_gw_fct_waterbalance`) works with the table [`om_waterbalance`](https://github.com/Giswater/giswater_qgis_plugin/wiki/om_waterbalance)  <br>
+The water balance calculation (function `ws_gw_fct_waterbalance`) works with the table [`om_waterbalance`](https://github.com/giswater/plugin/wiki/om_waterbalance)  <br>
 This table have been created according the IWA standards. As result columns for this table comes from this image:
 
-<img src=https://github.com/Giswater/docs/blob/master/github/img/iwa_water_balance.png alt="drawing" width="800"/>
+<img src=https://github.com/giswater/docs/blob/master/github/img/iwa_water_balance.png alt="drawing" width="800"/>
 
 by filling on table `om_waterbalance` some of this values:
 

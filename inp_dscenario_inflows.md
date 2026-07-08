@@ -7,7 +7,7 @@ Specifies external hydrographs and pollutographs that enter the drainage system 
 |dscenario_id| int4|Id of descenario|| 
 |node_id| varchar(50)|Id of node||
 |order_id| int4|Id||
-|timser_id| varchar(16)| Id of timeseries, defined on [inp_timeseries](https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_inp_timeseries)|| 
+|timser_id| varchar(16)| Id of timeseries, defined on [inp_timeseries](https://github.com/giswater/plugin/wiki/ud_inp_timeseries)|| 
 |sfactor| numeric(12, 4)|Scaling factor that multiplies the recorded time series values||
 |base| numeric(12, 4)|Constant baseline value added to the time series value||
-|pattern_id| varchar(16)|Id of pattern, defined on [inp_pattern](https://github.com/Giswater/giswater_qgis_plugin/wiki/ud_inp_pattern)|| 
+|pattern_id| varchar(16)|Id of pattern, defined on [inp_pattern](https://github.com/giswater/plugin/wiki/ud_inp_pattern)|| 

@@ -9,12 +9,12 @@ SELECT gw_fct_getmincut($${
 "data":{"x":"419534.15219828", "y":"4576491.4086902", "srid_arg":"25831", "mincut_id_arg":null, "device":3, "insert_data":"arc", 
 "element_type":{}, "lang":"es"}}$$);
 ```
-**Common input parameters:**[ (`client`, `form`, `feature`)](https://github.com/Giswater/giswater_qgis_plugin/wiki/PLpgSQL-function-input-parameters)
+**Common input parameters:**[ (`client`, `form`, `feature`)](https://github.com/giswater/plugin/wiki/PLpgSQL-function-input-parameters)
 
 **Specific input parameters:** (`data`)<br/> 
 We always work with names as much autodocumented as possible. If you feel some else please request it to info@giswater.org.
 
-**Common output parameters:**[ (`status`, `message`, `version`)](https://github.com/Giswater/giswater_qgis_plugin/wiki/PLpgSQL-function-output-parameters)
+**Common output parameters:**[ (`status`, `message`, `version`)](https://github.com/giswater/plugin/wiki/PLpgSQL-function-output-parameters)
 
 **Specific output parameters:** (`body`)<br/> 
 We always work with names as much autodocumented as possible. If you feel some else please request it to info@giswater.org.

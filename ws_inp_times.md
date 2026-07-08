@@ -15,4 +15,4 @@ Defines various time step parameters used in the simulation.
 |report_timestep | character varying(10) | Time interval between which output results are reported|`1:00` | |   
 |report_start | character varying(10) | Length of time into the simulation at which output results begin to be reported.  |`0:00` | |   
 |start_clocktime | character varying(10) |Time of day (e.g., 3:00 PM) at which the simulation begins |`12` | |   
-|statistic | character varying(18) |Determines what kind of statistical post-processing should be done on the time series of simulation results generated, defined on [inp_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/inp_typevalue) as _inp_value_times_ |`NONE` | |   
+|statistic | character varying(18) |Determines what kind of statistical post-processing should be done on the time series of simulation results generated, defined on [inp_typevalue](https://github.com/giswater/plugin/wiki/inp_typevalue) as _inp_value_times_ |`NONE` | |   

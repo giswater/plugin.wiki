@@ -5,7 +5,7 @@ Identifies the pollutants being analyzed.
 | Column name | Data type | Description | Domain values|
 |:---:|:---:|:---:|:---:|
 |poll_id | character varying(16)| Id of the pollutant| | |   
-|units_type | character varying(18)| Concentration units, defined on [inp_typevalue](https://github.com/Giswater/giswater_qgis_plugin/wiki/inp_typevalue) as _inp_value_pollutants_| `[#/L, MG/L, UG/L]`| |   
+|units_type | character varying(18)| Concentration units, defined on [inp_typevalue](https://github.com/giswater/plugin/wiki/inp_typevalue) as _inp_value_pollutants_| `[#/L, MG/L, UG/L]`| |   
 |crain | numeric(12,4)|Concentration of pollutant in rainfall | | |   
 |cgw | numeric(12,4)|Concentration of pollutant in groundwater | | |   
 |cii | numeric(12,4)|Concentration of pollutant in inflow/infiltration | | |   

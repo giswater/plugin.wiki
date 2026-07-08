@@ -8,7 +8,7 @@ Inventory table, that stores id and specific data of features with system id **T
 |:---:|:---:|:---:|
 | connec_id | character varying(16) | Id of connec|
 | linked_connec | character varying(16)|Associated connection | |
-| cat_valve | character varying(30) |Valve related to element, defined on [cat_node](https://github.com/Giswater/giswater_qgis_plugin/wiki/cat_node)| |
+| cat_valve | character varying(30) |Valve related to element, defined on [cat_node](https://github.com/giswater/plugin/wiki/cat_node)| |
 | drain_diam | numeric(12,3) | Drain diameter (mm)| | 
 | drain_exit | character varying(100) | Drain outlet| | 
 | drain_gully | character varying(100) | Drain gully| | 
