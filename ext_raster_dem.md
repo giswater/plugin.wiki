@@ -1,0 +1,12 @@
+---
+## Description:
+Catalog of raster.
+
+## Fields:
+
+| Column name | Data type | Description |
+|:---:|:---:|:---:| 
+|id| integer| Id | |
+|rast | raster | Raster data | |
+|rastercat_id | text |Raster type, defined on [ext_cat_raster](https://github.com/Giswater/giswater_qgis_plugin/wiki/ext_cat_raster) | |
+|envelope | geometry (Polygon,SRID)| Polygon field, with a grid, that allows subdivision and faster performance of a raster| |

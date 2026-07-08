@@ -1,0 +1,11 @@
+In order find out how does zonification work in Giswater, check out section [Mapzones](https://github.com/Giswater/giswater_qgis_plugin/wiki/Mapzones).
+* [crm_zone](https://github.com/Giswater/giswater_qgis_plugin/wiki/crm_zone)
+* [dma](https://github.com/Giswater/giswater_qgis_plugin/wiki/dma)
+* [dqa](https://github.com/Giswater/giswater_qgis_plugin/wiki/dqa)
+* [exploitation](https://github.com/Giswater/giswater_qgis_plugin/wiki/exploitation)
+* [macrodma](https://github.com/Giswater/giswater_qgis_plugin/wiki/macrodma)
+* [macrodqa](https://github.com/Giswater/giswater_qgis_plugin/wiki/macrodqa)
+* [macrosector](https://github.com/Giswater/giswater_qgis_plugin/wiki/macrosector)
+* [macroexploitation](https://github.com/Giswater/giswater_qgis_plugin/wiki/macroexploitation)
+* [presszone](https://github.com/Giswater/giswater_qgis_plugin/wiki/presszone)
+* [sector](https://github.com/Giswater/giswater_qgis_plugin/wiki/sector)
