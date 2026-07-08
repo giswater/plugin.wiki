@@ -1,7 +1,7 @@
 ---
 ## List of Data quality functions 
 
-* [gw_fct_grafanalytics_check_data](https://github.com/Giswater/giswater_qgis_plugin/wiki/gw_fct_grafanalytics_check_data)
+* [gw_fct_graphanalytics_check_data](https://github.com/Giswater/giswater_qgis_plugin/wiki/gw_fct_graphanalytics_check_data)
 * [gw_fct_om_check_data](https://github.com/Giswater/giswater_qgis_plugin/wiki/gw_fct_om_check_data)
 * [gw_fct_pg2epa_check_data](https://github.com/Giswater/giswater_qgis_plugin/wiki/gw_fct_pg2epa_check_data)
 * [gw_fct_pg2epa_check_network](https://github.com/Giswater/giswater_qgis_plugin/wiki/gw_fct_pg2epa_check_network)

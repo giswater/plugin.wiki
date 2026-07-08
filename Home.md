@@ -11,6 +11,28 @@ All work is released under GNU-GPL V3. We hope you like it. Enjoy it!
 | Learn about who we are and what we do | Basic concepts for the QGIS plugin and the database model | Functions, workflows and development guides | How to contribute to our code |
 
 ---
+
+### QGIS Plugin
+
+* [Getting started](https://github.com/Giswater/giswater_qgis_plugin/wiki/Getting-started)
+* [QGIS Plugin](https://github.com/Giswater/giswater_qgis_plugin/wiki/QGIS-plugin)
+* [QGIS Projects](https://github.com/Giswater/giswater_qgis_plugin/wiki/QGIS-projects)
+* [Funcionalities](https://github.com/Giswater/giswater_qgis_plugin/wiki/Funcionalities)
+* [User's setup](https://github.com/Giswater/giswater_qgis_plugin/wiki/User's-setup)
+* [Admin's config](https://github.com/Giswater/giswater_qgis_plugin/wiki/Admin's-config)
+
+### Database Model
+
+* [Getting started](https://github.com/Giswater/giswater_qgis_plugin/wiki/Getting-started)
+* [**Dbmodel: filling tables and strategies**](https://github.com/Giswater/giswater_qgis_plugin/wiki/Dbmodel:-filling-tables-and-strategies) — main entry point for table documentation
+* [Catalogs](https://github.com/Giswater/giswater_qgis_plugin/wiki/Catalogs)
+* [Mapzones](https://github.com/Giswater/giswater_qgis_plugin/wiki/Mapzones)
+* [Config](https://github.com/Giswater/giswater_qgis_plugin/wiki/Config)
+* [EPA](https://github.com/Giswater/giswater_qgis_plugin/wiki/Epa)
+* [Stored procedures](https://github.com/Giswater/giswater_qgis_plugin/wiki/Stored-procedures) — PL/pgSQL function reference
+
+---
+
 Here you can check [Version compatibility](https://github.com/Giswater/giswater_qgis_plugin/wiki/Version-compatibility) with **QGIS** and **PostgreSQL**.<br>
 Also, you can visit our [website](https://www.giswater.org/downloads/?lang=en) for downloading the compatible version, our [GitBook Manual](https://giswater.gitbook.io/giswater-manual/) and our [forum](https://www.giswater.org/foro/) in giswater.org.
 

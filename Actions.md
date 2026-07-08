@@ -5,7 +5,7 @@
 * [gw_fct_getchilds](https://github.com/Giswater/giswater_qgis_plugin/wiki/gw_fct_getchilds)
 * [gw_fct_getcolumnsfromid](https://github.com/Giswater/giswater_qgis_plugin/wiki/gw_fct_getcolumnsfromid)
 * [gw_fct_getconfig](https://github.com/Giswater/giswater_qgis_plugin/wiki/gw_fct_getconfig)
-* [gw_fct_getdimensioning](gw_fct_getdimensioning)
+* [gw_fct_getdimensioning](https://github.com/Giswater/giswater_qgis_plugin/wiki/gw_fct_getdimensioning)
 * [gw_fct_getlist](https://github.com/Giswater/giswater_qgis_plugin/wiki/gw_fct_getlist)
 * [gw_fct_getmincut](https://github.com/Giswater/giswater_qgis_plugin/wiki/gw_fct_getmincut)
 * [gw_fct_getpermissions](https://github.com/Giswater/giswater_qgis_plugin/wiki/gw_fct_getpermissions)
